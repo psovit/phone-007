@@ -62,6 +62,7 @@ flutter:
     - assets/images/arianna-jada.jpg
     - assets/images/koolshooters.jpg
     - assets/images/mikhail-nilov.jpg
+    - assets/images/lakeview.jpg
 
   fonts:
     - family: Caveat

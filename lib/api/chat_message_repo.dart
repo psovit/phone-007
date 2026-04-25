@@ -7,6 +7,9 @@ abstract class ChatMessageRepository {
 class ChatMessageApi implements ChatMessageRepository {
   @override
   Future<List<ChatThreadView>> getChatMessages(int missionId) async {
+    if (missionId == 5) {
+      return _mission5();
+    }
     if (missionId != 1) {
       if (missionId == 3) {
         return _mission3();
@@ -407,6 +410,116 @@ class ChatMessageApi implements ChatMessageRepository {
             id: 2,
             message:
                 'She is not my mom and you are not my dad. Don\'t text me ever.',
+            sender: 'You',
+          ),
+        ],
+      ),
+    ];
+  }
+
+  List<ChatThreadView> _mission5() {
+    return <ChatThreadView>[
+      ChatThreadView(
+        missionId: 5,
+        chatThreadId: 5,
+        senderName: 'Security Guard',
+        senderImageUrl: 'assets/images/koolshooters.jpg',
+        senderNumber: '',
+        chatMessages: <ChatMessage>[
+          ChatMessage(
+            chatThreadId: 1,
+            sentDate: DateTime.now().subtract(
+              const Duration(days: 5, hours: 8),
+            ),
+            id: 1,
+            message: 'Sir, I don\'t want to work the night shifts.',
+            sender: 'Security Guard',
+          ),
+          ChatMessage(
+            chatThreadId: 1,
+            sentDate: DateTime.now().subtract(
+              const Duration(days: 5, hours: 7),
+            ),
+            id: 4,
+            message: 'Why what happened?',
+            sender: 'You',
+          ),
+          ChatMessage(
+            chatThreadId: 1,
+            sentDate: DateTime.now().subtract(
+              const Duration(days: 5, hours: 7),
+            ),
+            id: 1,
+            message:
+                'I am not sure but at night I hear strange voices from the 4th floor.',
+            sender: 'Security Guard',
+          ),
+          ChatMessage(
+            chatThreadId: 1,
+            sentDate: DateTime.now().subtract(
+              const Duration(days: 5, hours: 5),
+            ),
+            id: 4,
+            message:
+                'Maybe it is just your ears ringing. Get some good rest before coming to work.',
+            sender: 'You',
+          ),
+          ChatMessage(
+            chatThreadId: 4,
+            sentDate: DateTime.now().subtract(
+              const Duration(days: 2, hours: 4),
+            ),
+            id: 1,
+            message:
+                'Sir, the guest in the very last room on the 4th floor is complaining about noises again.',
+            sender: 'Security Guard',
+          ),
+          ChatMessage(
+            chatThreadId: 1,
+            sentDate: DateTime.now().subtract(
+              const Duration(days: 2, hours: 3),
+            ),
+            id: 4,
+            message: 'Is it the one next to the storage closet?',
+            sender: 'You',
+          ),
+          ChatMessage(
+            chatThreadId: 4,
+            sentDate: DateTime.now().subtract(
+              const Duration(days: 2, hours: 2),
+            ),
+            id: 3,
+            message:
+                'Yes, Room 403 is the closet, it' 's the one right after that.',
+            sender: 'Security Guard',
+          ),
+        ],
+      ),
+      ChatThreadView(
+        missionId: 5,
+        chatThreadId: 5,
+        senderName: 'Chef Sunil',
+        senderImageUrl: 'assets/images/arianna-jada.jpg',
+        senderNumber: '',
+        chatMessages: <ChatMessage>[
+          ChatMessage(
+            chatThreadId: 5,
+            sentDate: DateTime.now().subtract(
+              const Duration(days: 1, hours: 13),
+            ),
+            id: 1,
+            message: 'Did you find that guest' 's missing diamond ring?',
+            sender: 'Chef Sunil',
+          ),
+          ChatMessage(
+            chatThreadId: 5,
+            sentDate: DateTime.now().subtract(
+              const Duration(days: 1, hours: 12),
+            ),
+            id: 2,
+            message: 'Not yet. I'
+                'm going to the 4th floor now. I hope they didn'
+                't drop it down the drain again.',
             sender: 'You',
           ),
         ],

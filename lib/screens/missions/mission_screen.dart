@@ -338,7 +338,7 @@ class _MissionScreenState extends State<MissionScreen> {
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: <Widget>[
                   const Text(
-                    'Think you got it?',
+                    'Enter the answer you found detective.',
                     style: TextStyle(fontSize: 26),
                   ),
                   Text(

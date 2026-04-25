@@ -24,7 +24,7 @@ class InternetBrowserApi implements InternetBrowserRepository {
         BrowserSearchItemView(
           6,
           missionId,
-          'Lake View Resort Address',
+          'Hotel Lake View Address',
           isRecentSearch: false,
         ),
       ],
